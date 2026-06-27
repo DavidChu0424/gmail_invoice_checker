@@ -1,0 +1,8 @@
+{
+  "gmail_query": "(發票 OR 電子發票 OR invoice) newer_than:180d",
+  "max_messages": 500,
+  "target_file": "invoice_targets.csv",
+  "output_excel": "invoice_compare_result.xlsx",
+  "output_found_csv": "found_invoices.csv",
+  "download_pdf_attachments": true
+}
